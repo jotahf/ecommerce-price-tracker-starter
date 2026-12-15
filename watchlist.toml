@@ -18,7 +18,7 @@ query = "panela pressao mondial pe-40"
 include = ["mondial", "pe-40"]
 exclude = ["borracha", "valvula", "anel", "peca", "tampa"]
 min_price = 150
-max_price = 320
+max_price = 300
 max_results = 30
 
 [[search]]
@@ -29,5 +29,16 @@ query = "air fryer forno mondial afon-12l"
 include = ["mondial", "afon"]
 exclude = ["cesto", "grelha", "peca", "forma"]
 min_price = 250
-max_price = 420
+max_price = 399
+max_results = 30
+
+[[search]]
+name = "Aparelho de jantar Oxford Ryo Maresia 20 peças"
+source = "mercadolibre"
+site = "MLB"
+query = "aparelho jantar oxford ryo maresia 20 pecas"
+include = ["oxford", "ryo", "maresia"]
+exclude = ["prato", "tigela", "xicara", "avulso", "reposicao"]
+min_price = 180
+max_price = 280
 max_results = 30
